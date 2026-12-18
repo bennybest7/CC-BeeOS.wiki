@@ -9,7 +9,8 @@ Setting 'compare' to **true** returns the version as a whole number (see the tab
 Setting 'compare' to **false** returns the version as a string.
 
 Compare numbers:
-- BeeOS v1.0.0: **1**
+- BeeOS v1.0.0: `1`
+- BeeOS v1.1.0: `2`
 
 # bWrite(text, text_color, bg_color, x, y)
 Write a string to the screen at the specified **x** and **y** coordinates, with the specified **colors**.
@@ -39,5 +40,14 @@ Sets the current directory, automatically handling absolute/relative paths.
 
 # resolve(dir)
 Converts relative paths to absolute paths.  
-Works identically as shell.resolve()
+Works almost the same as `shell.resolve()` in CraftOS.
 
+# readFile(path,line)
+_(Introduced in BeeOS v1.1.0)_  
+Returns the contents of the file specified with 'path'.  
+Setting 'line' to **true** returns only the first line of the file.
+
+# writeFile(text,path,append)
+_(Introduced in BeeOS v1.1.0)_  
+Write the string specified with 'text' to the file specified with 'path'.  
+Setting 'append' to **true** will append the string at the end of the file.
