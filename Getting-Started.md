@@ -2,7 +2,7 @@
 To install BeeOS on a computer running CraftOS, run the following command: `wget run https://raw.githubusercontent.com/bennybest7/CC-BeeOS/refs/heads/main/installer.lua`  
 
 The installer will guide you trough the process of installing BeeOS.  
-You can also select additional packages to install. It is recommended to install these packages because you currently can't easily install them after the installation of BeeOS finished.
+After the installation, you can install additional packages with BeePKG.  
 
 # Basic Navigation:
 In order to properly use BeeOS, you will need to know a few basic commands:
