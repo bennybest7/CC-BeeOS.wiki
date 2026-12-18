@@ -1,4 +1,4 @@
-You can configure BeeOS by using configuation files.  
+You can configure BeeOS by using configuration files.  
 Configuration files are located in `/beeos/cfg/`.  
 
 By default, BeeOS comes with three configuration files:
